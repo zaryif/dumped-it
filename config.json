@@ -1,0 +1,13 @@
+{
+  "watch_dir": "~/Downloads",
+  "dump_dir": "~/Downloads/Dumped-It",
+  "date_format": "default",
+  "poll_interval": 2.0,
+  "date_source": "mtime",
+  "ignored_files": [
+    ".DS_Store",
+    ".localized",
+    "desktop.ini",
+    "thumbs.db"
+  ]
+}

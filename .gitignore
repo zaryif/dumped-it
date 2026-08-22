@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
+.localized
+dumped_it.log
+*.tmp
+*.download
+*.crdownload
+.venv/
+env/
