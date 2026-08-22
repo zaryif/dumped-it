@@ -12,7 +12,7 @@
 
 ## ⚡ What is Dumped It!?
 
-**Dumped It!** is a ultra-lightweight background automation daemon for **macOS, Linux, and Windows**. 
+**Dumped It!** is an ultra-lightweight background automation daemon for **macOS, Linux, and Windows**. 
 
 Unlike traditional file sorters that fragment your downloads into confusing extension categories (`PDFs/`, `Videos/`, `Images/`), **Dumped It!** preserves your raw files exactly as they are—dumping them directly into **clean, chronologically formatted date subfolders** inside your preferred target directory.
 
@@ -137,26 +137,6 @@ systemctl --user status dumped-it.service
 ### 🪟 Windows (Startup Folder)
 The PowerShell installer automatically places a shortcut in your Startup folder (`shell:startup`). To manage manually:
 - Open `Run` (`Win + R`), type `shell:startup`, and manage the `DumpedIt.lnk` shortcut.
-
----
-
-## 📲 Social Sharing & Notion DM Automation Guide
-
-Want to share **Dumped It!** on Instagram, Twitter/X, or Notion and convert comments into automated DM leads?
-
-### 1. Notion Resource Template Setup
-Create a Notion page with:
-- A brief video/GIF of **Dumped It!** organizing your downloads folder in real time.
-- The 1-line installation commands.
-- Link to your GitHub repository: `https://github.com/zaryif/dumped-it`.
-
-### 2. Instagram Comment-to-DM Trigger (ManyChat)
-1. **Post / Reel Copy**: 
-   > *"Tired of a messy Downloads folder? 📦 I built a tool that automatically organizes all your downloads into daily folders in seconds! Comment **'DUMP'** below and I'll DM you the 1-click install command and Notion guide immediately!"*
-2. **ManyChat Setup**:
-   - **Trigger**: User comments on post containing keyword `DUMP` (or `DUMPED`).
-   - **Action**: Send automated Instagram DM:
-     > *"Hey! 🚀 Here is the link to **Dumped It!** on GitHub & Notion:\n\n👉 https://github.com/zaryif/dumped-it\n\nRun the 1-liner in your terminal to get started!"*
 
 ---
 
